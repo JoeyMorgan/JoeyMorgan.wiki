@@ -1,0 +1,1 @@
+Page author is solely responsible for content. Statements and opinions presented here are those of individual contributors. Gainwell Technologies is not responsible for the content of this document, nor does Gainwell Technologies endorse any product or position contained in this wiki.
